@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Choose a Template</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(180deg, #0D131C 0%, #111A26 100%);
+      color: white;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      overflow-x: hidden;
+      background-image: url('space9.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+    }
+
+    /* STAR DUST BACKGROUND */
+    .stars {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background: url('https://www.transparenttextures.com/patterns/stardust.png') repeat;
+      z-index: -1;
+      animation: moveStars 200s linear infinite;
+    }
+
+    @keyframes moveStars {
+      from { background-position: 0 0; }
+      to { background-position: 2000px 1000px; }
+    }
+
+    /* PAGE HEADING */
+    h2 {
+      margin-top: 40px;
+      margin-bottom: 30px;
+      text-align: center;
+      font-size: 2em;
+      letter-spacing: 1px;
+      color: #ffffff;
+    }
+
+    .template-container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+      padding: 50px 20px;
+      max-width: 1200px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(0, 204, 255, 0.3);
+      border-radius: 16px;
+      width: 320px;
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 0 25px rgba(0, 204, 255, 0.3);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .card-content {
+      padding: 20px;
+      text-align: center;
+    }
+
+    .card-content h2 {
+      font-size: 1.3em;
+      margin-bottom: 10px;
+      color: #00ccff;
+    }
+
+    .card-content p {
+      font-size: 0.95em;
+      color: #ddd;
+      line-height: 1.4;
+      margin-bottom: 20px;
+    }
+
+    /* FIXED BUTTON STYLES */
+    .card-content a {
+      display: inline-block;
+      background-color: #00ccff;
+      color: white;
+      text-decoration: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-weight: 500;
+      transition: all 0.3s ease;
+      box-shadow: 0 0 10px rgba(0, 204, 255, 0.3);
+    }
+
+    .card-content a:hover {
+      background-color: #0099cc;
+      box-shadow: 0 0 15px rgba(0, 204, 255, 0.6);
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <div class="stars"></div>
+
+  <h2>Choose A Template To Start With</h2>
+
+  <div class="template-container">
+    <!-- Card 1 -->
+    <div class="card">
+      <img src="space11.jpg" alt="Capsule Template" />
+      <div class="card-content">
+        <h2>Capsule Shaped</h2>
+        <p>
+          Capsule-like habitat,<br>
+          2 crew members,<br>
+          short duration mission,<br>
+          for LEO.
+        </p>
+        <a href="scratch.html">Use This Template</a>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card">
+      <img src="space12.png" alt="Cylindrical Template" />
+      <div class="card-content">
+        <h2>Cylindrical Shaped</h2>
+        <p>
+          Cylindrical habitat,<br>
+          3 crew members,<br>
+          long duration mission,<br>
+          for Earth's Orbit.
+        </p>
+        <a href="scratch.html">Use This Template</a>
+      </div>
+    </div>
+
+    </div>
+  </div>
+</body>
+</html>
